@@ -1,0 +1,15 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/><title>Globish変換 – Globish 1500</title><link rel="manifest" href="./manifest.webmanifest"/><link rel="stylesheet" href="./app.css"/></head><body>
+<header><div class="title">Globish 変換（日本語 → 簡単な英語）</div></header>
+<main>
+  <div class="card">
+    <textarea id="jpInput" rows="6" class="search" placeholder="日本語文を入力してください"></textarea>
+    <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap;">
+      <button id="convertBtn" class="btn primary">変換する</button>
+      <button id="copyBtn" class="btn ghost">コピー</button>
+    </div>
+    <div class="card" style="margin-top:14px"><label class="muted">出力</label><pre id="converted" class="output" tabindex="0"></pre></div>
+  </div>
+</main>
+<nav class="tabbar">  <a href="./index.html"  aria-label="ホーム"><span class="icon">🏠</span>ホーム</a>  <a href="./dictionary.html" aria-label="辞書"><span class="icon">📚</span>辞書</a>  <a href="./convert.html" class="active" aria-label="変換"><span class="icon">🔁</span>変換</a>  <a href="./diary.html" aria-label="日記"><span class="icon">📝</span>日記</a></nav>
+<script src="./js/convert.js" type="module"></script>
+</body></html>

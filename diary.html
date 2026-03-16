@@ -1,0 +1,15 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/><title>日記 – Globish 1500</title><link rel="manifest" href="./manifest.webmanifest"/><link rel="stylesheet" href="./app.css"/></head><body>
+<header><div class="title">Globish 日記（端末に保存）</div></header>
+<main>
+  <div class="card">
+    <textarea id="diaryText" rows="6" class="search" placeholder="今日は何がありましたか？（Globish推奨）"></textarea>
+    <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap;">
+      <button id="saveDiary" class="btn primary">保存</button>
+      <button id="clearInput" class="btn ghost">クリア</button>
+    </div>
+  </div>
+  <div class="card"><h3 style="margin:4px 0 10px">保存した日記</h3><div id="diaryList" class="diary-list"></div></div>
+</main>
+<nav class="tabbar">  <a href="./index.html"  aria-label="ホーム"><span class="icon">🏠</span>ホーム</a>  <a href="./dictionary.html" aria-label="辞書"><span class="icon">📚</span>辞書</a>  <a href="./convert.html" aria-label="変換"><span class="icon">🔁</span>変換</a>  <a href="./diary.html" class="active" aria-label="日記"><span class="icon">📝</span>日記</a></nav>
+<script src="./js/diary.js" type="module"></script>
+</body></html>
